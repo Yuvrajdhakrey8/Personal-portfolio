@@ -75,7 +75,11 @@ const Contact = () => {
       value: "(+91) 83202-60497",
       link: "tel:+918320260497",
     },
-    { icon: <MapPin className="w-5 h-5" />, label: "Location", value: "India" },
+    {
+      icon: <MapPin className="w-5 h-5" />,
+      label: "Location",
+      value: "Ankleshwar, Gujarat, India",
+    },
     {
       icon: <Clock className="w-5 h-5" />,
       label: "Time Zone",

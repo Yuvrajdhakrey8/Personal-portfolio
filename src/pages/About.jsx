@@ -9,18 +9,18 @@ const About = () => {
   const achievements = [
     {
       icon: <Code2 className="w-6 h-6" />,
-      title: "4+ Key Projects",
-      description: "Scalable full-stack applications",
+      title: "6+ Key Projects",
+      description: "Scalable full-stack & AI platforms",
     },
     {
       icon: <Briefcase className="w-6 h-6" />,
-      title: "3+ Years Exp",
-      description: "Professional development experience",
+      title: "3.5+ Years Exp",
+      description: "Professional full-stack experience",
     },
     {
       icon: <GraduationCap className="w-6 h-6" />,
       title: "B.E Degree",
-      description: "Electronics & Communication",
+      description: "Electronics & Communication (7.3 CGPA)",
     },
   ];
 
@@ -55,23 +55,21 @@ const About = () => {
         <ScrollAnimation className="space-y-6">
           <div className="space-y-4">
             <p className="text-gray-300 leading-relaxed">
-              Hi! I'm Yuvraj Dhakrey, a passionate Full Stack Developer with
-              more than 3 years of experience in building scalable web
-              applications and delivering efficient, high-performance digital
-              solutions.
+              Hi! I'm Yuvraj Dhakrey, a Full Stack Developer with 3.5+ years of
+              experience delivering scalable web applications using React.js,
+              Next.js, TypeScript, Node.js, Express.js, MongoDB, and PostgreSQL.
             </p>
             <p className="text-gray-300 leading-relaxed">
               I completed my Bachelor of Engineering in Electronics &
               Communication from Government Engineering College. My journey has
               been marked by a transition from hardware fundamentals to
-              mastering the modern web stack, where I specialize in end-to-end
-              development.
+              mastering the modern web stack, with end-to-end feature ownership.
             </p>
             <p className="text-gray-300 leading-relaxed">
-              I excel in React, Node.js, and MongoDB, with a focus on creating
-              seamless user experiences and robust backend architectures. My
-              experience spans across building real-time systems, AI
-              integrations, and scalable management solutions.
+              I have a proven track record in API and webhook integrations,
+              workflow automation, database security hardening, AI-assisted PDF
+              tooling, pre-release code reviews, and mentoring junior
+              developers.
             </p>
           </div>
 
@@ -82,9 +80,9 @@ const About = () => {
               </h3>
               <ul className="list-none space-y-3">
                 {[
-                  "Based in India",
-                  "B.E. Electronics & Communication",
-                  "3+ Years Professional Experience",
+                  "Based in Ankleshwar, Gujarat, India",
+                  "B.E. Electronics & Communication (CGPA: 7.3)",
+                  "3.5+ Years Professional Experience",
                 ].map((fact) => (
                   <motion.li
                     key={fact}

@@ -17,29 +17,29 @@ const NotFound = lazy(() => import("./pages/NotFound"));
 // Per-page SEO metadata
 const pageMeta = {
   "/": {
-    title: "Yuvraj Dhakrey - Full Stack Developer | MERN Stack Expert",
+    title: "Yuvraj Dhakrey - Full Stack Developer | MERN & TypeScript",
     description:
-      "Yuvraj Dhakrey — Full Stack Developer specializing in MERN stack, React.js, Node.js, Next.js and TypeScript. Based in Surat, Gujarat, India.",
+      "Yuvraj Dhakrey — Full Stack Developer with 3.5+ years of experience specializing in React.js, Next.js, TypeScript, Node.js, MongoDB, and PostgreSQL. Based in Ankleshwar, Gujarat, India.",
   },
   "/about": {
     title: "About - Yuvraj Dhakrey | Full Stack Developer",
     description:
-      "Learn about Yuvraj Dhakrey — Bachelor of Engineering graduate, Full Stack Developer with 3+ years of experience. Based in Surat, Gujarat, India.",
+      "Learn about Yuvraj Dhakrey — Bachelor of Engineering graduate, Full Stack Developer with 3.5+ years of experience. Based in Ankleshwar, Gujarat, India.",
   },
   "/projects": {
     title: "Projects - Yuvraj Dhakrey | Full Stack Developer Portfolio",
     description:
-      "Explore full-stack web projects built by Yuvraj Dhakrey using React.js, Node.js, MongoDB, Next.js and TypeScript.",
+      "Explore full-stack web projects built by Yuvraj Dhakrey using React.js, Node.js, MongoDB, PostgreSQL, Next.js and TypeScript.",
   },
   "/skills": {
-    title: "Skills - Yuvraj Dhakrey | React, Node.js, MERN Stack",
+    title: "Skills - Yuvraj Dhakrey | React, Node.js, PostgreSQL, AWS",
     description:
-      "Technical skills of Yuvraj Dhakrey — React.js, Node.js, Express, MongoDB, Next.js, TypeScript, AWS, Docker and more.",
+      "Technical skills of Yuvraj Dhakrey — React.js, Next.js, TypeScript, Node.js, Express.js, GraphQL, MongoDB, PostgreSQL, AWS and more.",
   },
   "/experience": {
     title: "Experience - Yuvraj Dhakrey | Full Stack Developer",
     description:
-      "Professional experience of Yuvraj Dhakrey including full stack web development roles.",
+      "Professional experience of Yuvraj Dhakrey at WebStrail Technologies, Zechrome Technologies, and Rainbow IT Services.",
   },
   "/education": {
     title: "Education - Yuvraj Dhakrey | B.E. Electronics & Communication",
@@ -49,7 +49,7 @@ const pageMeta = {
   "/contact": {
     title: "Contact - Yuvraj Dhakrey | Hire a Full Stack Developer",
     description:
-      "Get in touch with Yuvraj Dhakrey for freelance projects, job opportunities or collaborations. Based in Surat, Gujarat, India.",
+      "Get in touch with Yuvraj Dhakrey for freelance projects, job opportunities or collaborations. Based in Ankleshwar, Gujarat, India.",
   },
 };
 

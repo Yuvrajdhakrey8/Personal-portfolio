@@ -85,8 +85,9 @@ const Home = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
         >
-          Software Developer specializing in Full Stack Development with
-          expertise in React.js, Node.js and modern Web Technologies.
+          Software Developer with 3.5+ years of experience building scalable
+          full-stack web applications using React.js, Next.js, TypeScript,
+          Node.js, MongoDB, and PostgreSQL.
         </motion.p>
 
         <motion.div

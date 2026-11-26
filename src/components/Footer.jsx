@@ -33,7 +33,7 @@ const Footer = () => {
               </span>
             </Link>
             <p className="text-sm text-gray-400">
-              Full Stack Developer based in Surat, Gujarat, India.
+              Full Stack Developer based in Ankleshwar, Gujarat, India.
             </p>
           </div>
 

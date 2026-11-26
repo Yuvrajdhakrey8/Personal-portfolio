@@ -31,7 +31,7 @@ const searchData = [
     title: 'Skills',
     description: 'Explore my technical skills and expertise',
     path: '#skills',
-    keywords: ['skills', 'technologies', 'programming', 'languages', 'frameworks', 'web', 'development', 'software', 'tools', 'react', 'node', 'javascript', 'typescript', 'next.js', 'mongodb', 'sql'],
+    keywords: ['skills', 'technologies', 'programming', 'languages', 'frameworks', 'web', 'development', 'software', 'tools', 'react', 'node', 'javascript', 'typescript', 'next.js', 'mongodb', 'postgresql', 'graphql', 'typeorm', 'aws', 'webhooks', 'rbac', 'twilio'],
   },
   {
     title: 'Projects',

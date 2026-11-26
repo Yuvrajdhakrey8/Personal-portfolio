@@ -7,7 +7,7 @@ export const CONTACT_INFO = {
   email: 'yuvrajdhakrey8@gmail.com',
   phone: '(+91) 83202-60497',
   whatsapp: '+918320260497',
-  location: 'Surat, Gujarat, India',
+  location: 'Ankleshwar, Gujarat, India',
   timezone: 'IST (UTC+5:30)',
   github: 'https://github.com/Yuvrajdhakrey8',
   linkedin: 'https://www.linkedin.com/in/yuvraj-k-dhakrey-a2597b241/',

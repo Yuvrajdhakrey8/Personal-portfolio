@@ -18,7 +18,7 @@ const Education = () => {
       location: "India",
       duration: "2019 - 2023",
       degree: "Bachelor of Engineering (Electronics & Communication)",
-      grade: "Completed",
+      grade: "CGPA: 7.3",
       image: collegeImg,
       resultUrl: "#",
       coursework: [

@@ -8,7 +8,7 @@
   <img src="https://skillicons.dev/icons?i=react,vite,typescript,tailwind,nodejs,mongodb,express,git" alt="Tech Stack Icons" />
 </p>
 
-<h3>Full Stack Developer · MERN Stack Specialist · Surat, Gujarat, India</h3>
+<h3>Full Stack Developer · React, Next.js, Node.js, PostgreSQL · Ankleshwar, Gujarat, India</h3>
 
 <br/>
 

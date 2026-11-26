@@ -14,17 +14,22 @@ import rainbowImg from "@/assets/experience/rainbow.jpg";
 const experiences = [
   {
     title: "Full Stack Developer",
-    company: "Webstrail",
+    company: "WebStrail Technologies",
     location: "India",
     period: "May 2025 - Present",
     type: "Full Time",
     image: webstrailImg,
     certificateUrl: "#",
     description: [
-      "Awarded 'Employee of the Month' for outstanding performance and dedication",
-      "Actively contributing to live client projects, handling full-cycle web development",
-      "Collaborating directly with clients for requirements and updates, working across diverse tech stacks",
-      "Solving complex challenges and building scalable frontend & backend solutions",
+      "Fortune Management (Lead Engineer): Replaced manual Excel workflows with a unified full-stack CRM (React.js, TypeScript, Node.js, MongoDB) featuring RBAC, analytics dashboards, and cloud document management.",
+      "AI PDF Generation & Cost Optimization: Built a dynamic, editable AI-assisted PDF editor and printing system (PDFKit, PDFMake, IronPDF) while minimizing AI generation costs; delivered Annual Planning and 3-Year Proforma modules.",
+      "Trublu-PFH (Dental CRM): Engineered automated monthly subscription billing, configurable pricing tiers, and retention email workflows; applied PostgreSQL and GraphQL while improving application performance.",
+      "Database Security Hardening: Eliminated an exposed database connection-URL vulnerability by enforcing access restrictions and block policies to prevent unauthorized system access.",
+      "GoHighLevel (GHL) Webhooks: Independently configured and maintained GHL API integrations and webhooks for reliable, real-time synchronization of live customer data.",
+      "Workflow Automation (Voter List GBA & Apartment Roster Matcher): Built the Voter List GBA frontend and repository from scratch, eliminating 3 manual scripts via a single automated pipeline; built and deployed the full-stack Apartment Roster Matcher app.",
+      "Fundraising Platform: Led full-stack development (Node.js, Express.js, MongoDB, React.js, JWT, RBAC, AWS S3, Azure Blob Storage), preventing failed-payment and duplicate-submission edge cases.",
+      "Atharva Deployment: Deployed Atharva from scratch on AWS EC2 with an automated CI/CD pipeline, relational booking database, Calendly scheduling, and email automation.",
+      "Code Quality & Mentorship: Conducted regular pre-release PR reviews across staging and production, mentored 3 junior developers on architecture and debugging, and joined client meetings for direct requirement gathering.",
     ],
   },
   {
@@ -36,23 +41,22 @@ const experiences = [
     image: zechromeImg,
     certificateUrl: "#",
     description: [
-      "Developed and maintained scalable web applications using React.js and Node.js",
-      "Integrated third-party libraries and tools like Next.js, TypeScript, and SCSS",
-      "Built REST APIs, conducted code reviews, and mentored juniors to ensure high coding standards",
+      "Built and maintained scalable full-stack web applications using React.js, Next.js, TypeScript, Node.js, Express.js, and MongoDB.",
+      "Delivered reusable, responsive UI components with Material UI (MUI) and SCSS to accelerate frontend development.",
+      "Designed and maintained REST APIs for client projects and upheld code quality through peer reviews and junior mentoring.",
     ],
   },
   {
-    title: "Intern",
-    company: "Rainbow IT services",
+    title: "Web Development Intern",
+    company: "Rainbow IT Services",
     location: "India",
     period: "Jun 2022 - Jul 2022",
     type: "Internship",
     image: rainbowImg,
     certificateUrl: "#",
     description: [
-      "Gained hands-on experience building functional applications using HTML, CSS, JavaScript, and React.js",
-      "Demonstrated strong problem-solving skills by efficiently resolving challenges",
-      "Optimized application performance for better usability and scalability",
+      "Built functional frontend web applications using HTML5, CSS3, JavaScript, and React.js.",
+      "Debugged UI issues and improved page responsiveness and performance across frontend modules.",
     ],
   },
 ];
@@ -72,7 +76,7 @@ const Experience = () => {
 
       <div className="space-y-8 sm:space-y-12">
         {experiences.map((exp) => (
-          <ScrollAnimation key={exp.title}>
+          <ScrollAnimation key={`${exp.company}-${exp.title}`}>
             <div className="group relative bg-gray-800/50 rounded-xl sm:rounded-2xl overflow-hidden backdrop-blur-sm hover:bg-gray-800/70 transition-all border border-white/5">
               <div className="grid grid-cols-1 md:grid-cols-[1fr,300px]">
                 <div className="p-6 sm:p-8">
@@ -105,13 +109,20 @@ const Experience = () => {
                       >
                         <ArrowRight className="w-5 h-5 mt-0.5 text-gray-400 flex-shrink-0" />
                         <span className="leading-relaxed">
-                          {item.includes("Employee of the Month") ? (
-                            <span className="flex items-center gap-2 text-white font-medium">
-                              {item}
-                            </span>
-                          ) : (
-                            item
-                          )}
+                          {(() => {
+                            const colonIdx = item.indexOf(": ");
+                            if (colonIdx !== -1) {
+                              return (
+                                <>
+                                  <span className="text-white font-medium">
+                                    {item.slice(0, colonIdx + 1)}
+                                  </span>{" "}
+                                  {item.slice(colonIdx + 2)}
+                                </>
+                              );
+                            }
+                            return item;
+                          })()}
                         </span>
                       </li>
                     ))}
